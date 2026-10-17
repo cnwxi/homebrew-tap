@@ -1,9 +1,9 @@
 cask "epub-tool-newui" do
   arch arm: "arm64", intel: "x64"
 
-  version "26.9.22"
-  sha256 arm: "5d2b9a658f8117921876bf4f01868dc69d1177211ff948626fdec467df241ece",
-         intel: "e5e0576914e9cf50b2e2f49ad4302c97f02a7f325acff9c1e2cd8ec3c8098ed6"
+  version "26.10.17"
+  sha256 arm: "e9e8e6f0388bc5417ba9a7df9bea076ee6f37489798d8cbb06a8bc7fe637f542",
+         intel: "cea93a9f14375b3aa921b4c68ea4322299ed607cf806d8cf43b8ced73210b728"
   url "https://github.com/cnwxi/epub_tool_rust/releases/download/v#{version}/Epub.Tool.NewUI_#{version}_macos_#{arch}_small.dmg"
   name "Epub Tool NewUI"
   desc "EPUB 批量处理桌面工具"
